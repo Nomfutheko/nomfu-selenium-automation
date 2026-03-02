@@ -1,1 +1,1 @@
-# nomfi-selenium-automation
+# nomfu-selenium-automation
